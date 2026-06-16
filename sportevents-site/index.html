@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportEvents Management | Организация спортивных мероприятий</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-trophy"></i>
+                    <span>SportEvents <span class="highlight">Management</span></span>
+                </div>
+                <nav class="nav">
+                    <a href="#home" class="nav-link">Главная</a>
+                    <a href="#about" class="nav-link">О нас</a>
+                    <a href="#events" class="nav-link">Мероприятия</a>
+                    <a href="#services" class="nav-link">Услуги</a>
+                    <a href="#reviews" class="nav-link">Отзывы</a>
+                    <a href="#app" class="nav-link">Приложение</a>
+                    <a href="#contact" class="nav-link">Контакты</a>
+                </nav>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Организация спортивных <span class="highlight">мероприятий</span></h1>
+                <p class="hero-subtitle">Профессиональная организация турниров, соревнований и спортивных событий любого уровня</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Оставить заявку</a>
+                    <a href="#events" class="btn btn-outline">Мероприятия</a>
+                    <a href="#" class="btn btn-outline" id="userProfileBtn">
+                        <i class="fas fa-user"></i> Личный кабинет
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">О компании</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Мы создаем незабываемые спортивные события</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <i class="fas fa-calendar-check"></i>
+                    <h3>50+</h3>
+                    <p>Проведенных мероприятий</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-users"></i>
+                    <h3>1000+</h3>
+                    <p>Довольных участников</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-star"></i>
+                    <h3>4.9</h3>
+                    <p>Средняя оценка</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>5 лет</h3>
+                    <p>На рынке</p>
+                </div>
+            </div>
+            <div class="about-text">
+                <p>SportEvents Management — это команда профессионалов, специализирующаяся на организации спортивных мероприятий любого уровня. От корпоративных турниров до масштабных соревнований — мы берем на себя все аспекты организации, чтобы вы могли наслаждаться игрой.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ближайшие мероприятия</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Присоединяйтесь к нашим событиям</p>
+            </div>
+            <div class="events-grid" id="eventsGrid">
+                <div class="loading-spinner">
+                    <i class="fas fa-spinner fa-spin"></i> Загрузка мероприятий...
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наши услуги</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Полный спектр услуг для вашего мероприятия</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-futbol"></i>
+                    <h3>Аренда площадок</h3>
+                    <p>Лучшие спортивные площадки города</p>
+                    <span class="price">от 5000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Организация турниров</h3>
+                    <p>Полное сопровождение соревнований</p>
+                    <span class="price">от 15000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-id-card"></i>
+                    <h3>Судейство</h3>
+                    <p>Профессиональные судьи</p>
+                    <span class="price">от 8000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-camera"></i>
+                    <h3>Фото/Видео съемка</h3>
+                    <p>Профессиональная съемка и монтаж</p>
+                    <span class="price">от 7000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-truck"></i>
+                    <h3>Аренда оборудования</h3>
+                    <p>Спортивный инвентарь в аренду</p>
+                    <span class="price">от 3000 ₽</span>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-medkit"></i>
+                    <h3>Медобслуживание</h3>
+                    <p>Врач на мероприятии</p>
+                    <span class="price">от 4000 ₽</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Section -->
+    <section id="app" class="app-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Мобильное приложение</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Управляйте мероприятиями с любого устройства</p>
+            </div>
+            <div class="app-grid">
+                <div class="app-info">
+                    <h3>SportEvents Management App</h3>
+                    <p>Скачайте наше мобильное приложение для удобного управления заявками, отслеживания статуса мероприятий и получения уведомлений.</p>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn" id="playMarketBtn">
+                            <i class="fab fa-google-play"></i>
+                            <div>
+                                <small>Доступно в</small>
+                                <span>Google Play</span>
+                            </div>
+                        </a>
+                        <a href="#" class="app-btn" id="appStoreBtn">
+                            <i class="fab fa-apple"></i>
+                            <div>
+                                <small>Доступно в</small>
+                                <span>App Store</span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="github-link">
+                        <a href="https://github.com/SeRt4/masterok/tree/main" target="_blank" class="github-btn">
+                            <i class="fab fa-github"></i>
+                            <span>Исходный код на GitHub</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="app-preview">
+                    <i class="fas fa-mobile-alt"></i>
+                    <i class="fas fa-chart-line"></i>
+                    <i class="fas fa-bell"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Отзывы клиентов</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Что говорят о нас участники</p>
+            </div>
+            <div class="reviews-grid" id="reviewsGrid">
+                <div class="loading-spinner">
+                    <i class="fas fa-spinner fa-spin"></i> Загрузка отзывов...
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Свяжитесь с нами</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Оставьте заявку, и мы свяжемся с вами</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Адрес</h4>
+                            <p>г. Москва, ул. Спортивная, 15</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p>+7 (999) 123-45-67</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@sportevents.ru</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Режим работы</h4>
+                            <p>Пн-Пт: 9:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="orderForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Ваш Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder="Ваш телефон" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="eventSelect" required>
+                            <option value="">Выберите мероприятие</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Ваше сообщение"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Отправить заявку</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-trophy"></i>
+                    <span>SportEvents Management</span>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                </div>
+                <p class="footer-copyright">© 2026 SportEvents Management. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- User Profile Modal -->
+    <div id="userModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fas fa-user-circle"></i> Личный кабинет</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="loginForm" class="auth-form">
+                    <h3>Вход в систему</h3>
+                    <input type="email" id="loginEmail" placeholder="Email">
+                    <input type="password" id="loginPassword" placeholder="Пароль">
+                    <button id="loginBtn" class="btn btn-primary">Войти</button>
+                    <p>Нет аккаунта? <a href="#" id="showRegister">Зарегистрироваться</a></p>
+                </div>
+                <div id="registerForm" class="auth-form" style="display:none">
+                    <h3>Регистрация</h3>
+                    <input type="text" id="regName" placeholder="Фамилия Имя">
+                    <input type="email" id="regEmail" placeholder="Email">
+                    <input type="tel" id="regPhone" placeholder="Телефон">
+                    <input type="password" id="regPassword" placeholder="Пароль">
+                    <input type="password" id="regConfirmPassword" placeholder="Подтверждение пароля">
+                    <button id="registerBtn" class="btn btn-primary">Зарегистрироваться</button>
+                    <p>Уже есть аккаунт? <a href="#" id="showLogin">Войти</a></p>
+                </div>
+                <div id="userProfile" class="user-profile" style="display:none">
+                    <div class="profile-header">
+                        <i class="fas fa-user-circle fa-3x"></i>
+                        <h3 id="profileName"></h3>
+                        <p id="profileEmail"></p>
+                    </div>
+                    <div class="profile-orders">
+                        <h4>Мои заявки</h4>
+                        <div id="userOrders"></div>
+                    </div>
+                    <button id="logoutBtn" class="btn btn-outline">Выйти</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

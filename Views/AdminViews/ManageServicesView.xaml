@@ -1,0 +1,50 @@
+﻿<UserControl x:Class="SportEventsApp.Views.AdminViews.ManageServicesView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="💰 Управление услугами" FontSize="22" FontWeight="Bold" Margin="0,0,0,15"/>
+
+        <!-- Список услуг -->
+        <DataGrid x:Name="ServicesGrid" Grid.Row="1" AutoGenerateColumns="True" 
+                  CanUserAddRows="False" IsReadOnly="True" 
+                  AlternatingRowBackground="#F5F5F5" RowHeight="35"
+                  Margin="0,0,0,10"/>
+
+        <!-- Форма добавления услуги -->
+        <Border Grid.Row="2" Background="#F0F4F8" Padding="15" CornerRadius="10">
+            <StackPanel>
+                <TextBlock Text="➕ Добавить новую услугу" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="100"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0" Grid.Column="0" Text="Название:" FontWeight="SemiBold" VerticalAlignment="Center" Margin="5"/>
+                    <TextBox x:Name="ServiceNameBox" Grid.Row="0" Grid.Column="1" Margin="5" Height="30"/>
+
+                    <TextBlock Grid.Row="1" Grid.Column="0" Text="Стоимость:" FontWeight="SemiBold" VerticalAlignment="Center" Margin="5"/>
+                    <TextBox x:Name="CostBox" Grid.Row="1" Grid.Column="1" Margin="5" Height="30"/>
+
+                    <TextBlock Grid.Row="2" Grid.Column="0" Text="Описание:" FontWeight="SemiBold" VerticalAlignment="Center" Margin="5"/>
+                    <TextBox x:Name="DescriptionBox" Grid.Row="2" Grid.Column="1" Margin="5" Height="60" TextWrapping="Wrap"/>
+                </Grid>
+                <Button x:Name="AddServiceButton" Content="➕ Добавить услугу" Width="200" HorizontalAlignment="Right"
+                        Background="#27AE60" Foreground="White" FontWeight="Bold" Padding="10"
+                        Click="AddServiceButton_Click" Margin="0,10,0,0"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>
